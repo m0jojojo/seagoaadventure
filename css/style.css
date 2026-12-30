@@ -85,3 +85,6 @@ img{max-width:100%;display:block}a{color:var(--blue);text-decoration:none}h1,h2,
 @media(max-width:767px){.float{left:0;right:0;bottom:0;gap:0;grid-template-columns:1fr 1fr;box-shadow:0 -4px 16px rgba(4,22,52,.25)}
 .float a{width:auto;height:auto;border-radius:0;box-shadow:none;display:flex;align-items:center;justify-content:center;gap:9px;padding:15px 8px calc(15px + env(safe-area-inset-bottom));font-size:20px;line-height:26px}.float a:hover{transform:none;box-shadow:none}
 .float span{display:inline;font-size:16px;font-weight:700}.float .f-wa{color:var(--navy)}body{padding-bottom:calc(56px + env(safe-area-inset-bottom));background-color:var(--navy)}main{background:#fff}}
+/* orange menu button */
+.burger{width:48px;height:44px;margin-top:13px;padding:0 11px;border-radius:10px;background:#ff8a00;box-shadow:0 2px 10px rgba(255,138,0,.45);cursor:pointer}
+.burger i{height:3px;border-radius:2px;background:#041634;margin:5px 0}
